@@ -1,0 +1,28 @@
+[
+    {
+        "id": "2e662cf8fc0c7d83",
+        "type": "inject",
+        "z": "29502141e77144bc",
+        "d": true,
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "1",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "num",
+        "x": 100,
+        "y": 140,
+        "wires": [
+            [
+                "ebbfc82ba0283227"
+            ]
+        ]
+    }
+]
